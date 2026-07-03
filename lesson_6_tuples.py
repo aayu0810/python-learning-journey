@@ -24,5 +24,5 @@ print(tuple1)
 
 # we can also use tuple() constructor anywhere we want
 
-thistuple = tuple(("aayushya","Sukhdeep"))
+thistuple = tuple(("Aayushya","Sukhdeep"))
 print(thistuple)
